@@ -194,6 +194,6 @@ IT 390, Team 1, George Mason University
 |---|---|
 | Satya Pandla | Product Owner and Scrum Master; camera engine, integration and AWS deployment |
 | Harleen | Backend, MongoDB connection and Cognito sign-in |
-| [Name] | [Role] |
-| [Name] | [Role] |
-| [Name] | [Role] |
+| Yasmin | Web development. Frontend for final website. |
+| Lorien | Web development. Frontend for final website. |
+| Mario  | Business Development. Prepare statistics & market value for project. |
